@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}Create account · TaskNest{% endblock %}
+{% block content %}
+<section class="auth-card">
+  <p class="eyebrow">GET STARTED</p>
+  <h1>Create your account</h1>
+  <p class="muted">Make a private space for your tasks.</p>
+  <form method="post" class="form">
+    <label>Username<input type="text" name="username" required maxlength="40" autocomplete="username"></label>
+    <label>Email<input type="email" name="email" required autocomplete="email"></label>
+    <label>Password<input type="password" name="password" required minlength="8" autocomplete="new-password"><small>Use at least 8 characters.</small></label>
+    <button class="button" type="submit">Create account</button>
+  </form>
+  <p class="switch">Already registered? <a href="{{ url_for('login') }}">Sign in</a></p>
+</section>
+{% endblock %}

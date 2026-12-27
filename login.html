@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}Sign in · TaskNest{% endblock %}
+{% block content %}
+<section class="auth-card">
+  <p class="eyebrow">WELCOME BACK</p>
+  <h1>Sign in to your tasks</h1>
+  <p class="muted">Your tasks are private to your account.</p>
+  <form method="post" class="form">
+    <label>Email<input type="email" name="email" required autocomplete="email"></label>
+    <label>Password<input type="password" name="password" required autocomplete="current-password"></label>
+    <button class="button" type="submit">Sign in</button>
+  </form>
+  <p class="switch">New here? <a href="{{ url_for('register') }}">Create an account</a></p>
+</section>
+{% endblock %}
